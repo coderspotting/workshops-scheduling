@@ -1,0 +1,7 @@
+workshopName,interestType,personNames
+Intro to AI,mandatory,Alice;Bob
+Frontend Basics,mandatory,Charlie;David
+Backend Architectures,optional,Eve;Frank
+Project Management,mandatory,David;Grace
+Data Science,optional,Heidi;Alice
+Cloud Security,mandatory,Bob;Eve
